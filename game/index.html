@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERLINE: 8 sorties, 16 stages, 3 fire fronts, 18 refits, 20 feats — flying water-bombers over the Cinderpine valleys ahead of the wildfire</title>
+<meta name="description" content="A water-bomber flight game: scoop lakes, drop on fire lines, and choose between pushing through smoke or diverting as 3 wildfire fronts close 9 Cinderpine bases and towns across 8 sorties and 16 stages.">
+<style>
+  html, body { margin: 0; padding: 0; background: #0a2642; height: 100%; overflow: hidden; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100%; }
+  #game { width: min(100vw, 160vh); height: auto; aspect-ratio: 8 / 5; display: block; box-shadow: 0 12px 48px rgba(0,0,0,0.45); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="EMBERLINE water-bomber flight game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
